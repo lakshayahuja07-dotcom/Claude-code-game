@@ -1,14 +1,14 @@
-/* SAI Markets design tokens: Twilight Drive palette (#FF7B54 #FFB26B #2A2D34 #F7F3E3 #FFD8A8). --green is kept only for WhatsApp CTAs + self-hosted fonts (SIL OFL, see /assets/fonts/) */
+/* SAI Markets design tokens: Twilight Drive palette (#FF7B54 #FFB26B #2A2D34 #F7F3E3 #FFD8A8), light mode. --ink is the AA-safe accent for text/outlines on light backgrounds. --green is kept only for WhatsApp CTAs + self-hosted fonts (SIL OFL, see /assets/fonts/) */
 @font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/inter-400.woff2) format("woff2")}
 @font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/inter-600.woff2) format("woff2")}
 @font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/jakarta-700.woff2) format("woff2")}
 @font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/jakarta-800.woff2) format("woff2")}
 :root{
-  --base:#2A2D34;--elev:#33363F;--rec:#1F2127;
+  --base:#FBF8EE;--elev:#FFFFFF;--rec:#F3EDDC;--ink:#A63D17;
   --a1:#FF7B54;--a2:#FFB26B;--a3:#FFD8A8;--green:#33c078;--wa:#25d366;--danger:#ff7a7a;
-  --t1:#F7F3E3;--t2:#CFC8B8;--t3:#ADA697;
-  --glass:rgba(255,255,255,.06);--glass-strong:rgba(255,255,255,.09);--glass-b:rgba(255,255,255,.12);
-  --glass-hi:inset 0 1px 0 rgba(255,255,255,.14);--blur:blur(18px) saturate(140%);
+  --t1:#2A2D34;--t2:#4A4D55;--t3:#5E6168;
+  --glass:rgba(255,255,255,.62);--glass-strong:rgba(255,255,255,.85);--glass-b:rgba(42,45,52,.1);
+  --glass-hi:inset 0 1px 0 rgba(255,255,255,.9),0 8px 28px rgba(120,72,40,.08);--blur:blur(18px) saturate(140%);
   --font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
   --head:"Plus Jakarta Sans","Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
   --r:20px;--r-sm:12px;--r-pill:999px;
