@@ -1,5 +1,7 @@
 # SAI Markets image briefs
 
+> **Update:** the site is now light-only with no photos or illustrations on the pages. The hero dashboard, service card and showroom device images were removed. The briefs below are kept for reference only. Live image files are the logo, favicon, touch icon and OG banner.
+
 Every image ships today as a crisp SVG placeholder in `site/assets/images/`. To swap one in, generate the image, export it at the listed size, and either keep the filename or update the `src` in the generator output.
 Shared style for every prompt: *matte #1c1f24 charcoal surfaces, soft studio lighting, subtle rim light in #1394d8 blue, #1fa8a8 teal and #33c078 green, clean premium tech aesthetic, no text artifacts, no logos except SAI where stated.*
 

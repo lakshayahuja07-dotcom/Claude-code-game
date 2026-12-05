@@ -6,7 +6,7 @@
 .card ul{margin:0}
 .card-media{margin:-22px -22px 6px;border-radius:var(--r) var(--r) 0 0;overflow:hidden;background:var(--rec)}
 .card-media img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
-.icon{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:rgba(255,123,84,.16);color:var(--ink)}
+.icon{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,var(--a1),var(--a2));color:#2A2D34;box-shadow:0 6px 16px rgba(255,123,84,.35)}
 .icon svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 
 /* bento: 1 col → 2 col @768 → 12 col @1200 */
@@ -28,7 +28,7 @@
 /* hero */
 .hero{padding:36px 0 24px}
 .hero-main{padding:28px 22px;display:flex;flex-direction:column;justify-content:center}
-.hero-main h1{margin-bottom:.35em}
+.hero-main h1{margin-bottom:.35em;max-width:20ch}
 .hero-main .btn-row{margin:8px 0 20px}
 .hero-visual{padding:0;overflow:hidden;display:flex;align-items:stretch}
 .hero-visual{align-items:center;background:#2A2D34}
@@ -41,8 +41,7 @@
 /* spotlight */
 .spotlight{display:grid;gap:22px;padding:26px 22px;background:linear-gradient(135deg,rgba(255,123,84,.18),rgba(255,178,107,.14) 45%,rgba(255,216,168,.3)),var(--glass)}
 .spotlight .url{display:inline-block;padding:4px 10px;border-radius:8px;background:var(--rec);font:600 .95rem/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--ink)}
-.spotlight img{border-radius:var(--r-sm)}
-@media (min-width:1000px){.spotlight{grid-template-columns:1.05fr 1fr;align-items:center;padding:44px}}
+@media (min-width:1000px){.spotlight{padding:44px}}
 
 /* steps */
 .steps{counter-reset:s}
