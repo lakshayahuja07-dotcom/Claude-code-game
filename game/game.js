@@ -7,6 +7,7 @@
   /* ================= THEMES ================= */
   const THEMES = {
     sai: { bg: '#1c1f24', bgAccent: '#1394d8', floor: '#262b33', player: '#33c078', villain: '#1394d8', accent: '#1fa8a8', spark: '#ffffff', text: '#f3f5f8', hudBg: 'rgba(28,31,36,0.78)', bgA: 0.13 },
+    twilight: { bg: '#2A2D34', bgAccent: '#FF7B54', floor: '#33363F', player: '#F7F3E3', villain: '#FF7B54', accent: '#FFB26B', spark: '#FFD8A8', text: '#F7F3E3', hudBg: 'rgba(42,45,52,0.8)', bgA: 0.13 },
     showroom: { bg: '#f7f8fa', bgAccent: '#e5e7eb', floor: '#dfe3ea', player: '#111318', villain: '#e11d48', accent: '#1394d8', spark: '#f59e0b', text: '#111318', hudBg: 'rgba(255,255,255,0.82)', bgA: 0.9 },
     jmk: { bg: '#f5f6f8', bgAccent: '#e2e5eb', floor: '#d8dde6', player: '#0f172a', villain: '#0284c7', accent: '#15803d', spark: '#f97316', text: '#0f172a', hudBg: 'rgba(255,255,255,0.84)', bgA: 0.9 },
     hemvij: { bg: '#11100e', bgAccent: '#24201a', floor: '#1c1915', player: '#f5efe6', villain: '#c9a96e', accent: '#c9a96e', spark: '#fff4dc', text: '#f5efe6', hudBg: 'rgba(17,16,14,0.82)', bgA: 0.9 },
