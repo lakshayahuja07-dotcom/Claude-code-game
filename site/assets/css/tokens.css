@@ -1,0 +1,18 @@
+/* SAI Markets design tokens + self-hosted fonts (SIL OFL, see /assets/fonts/) */
+@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/inter-400.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/inter-600.woff2) format("woff2")}
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/jakarta-700.woff2) format("woff2")}
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/jakarta-800.woff2) format("woff2")}
+:root{
+  --base:#1c1f24;--elev:#23272e;--rec:#15181c;
+  --blue:#1394d8;--teal:#1fa8a8;--green:#33c078;--wa:#25d366;--danger:#ff7a7a;
+  --t1:#F3F6FA;--t2:#AAB4C2;--t3:#7E8999;
+  --glass:rgba(255,255,255,.06);--glass-strong:rgba(255,255,255,.09);--glass-b:rgba(255,255,255,.12);
+  --glass-hi:inset 0 1px 0 rgba(255,255,255,.14);--blur:blur(18px) saturate(140%);
+  --font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --head:"Plus Jakarta Sans","Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --r:20px;--r-sm:12px;--r-pill:999px;
+  --max:1200px;--gut:16px;--gap:14px;--hdr:64px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+@media (min-width:768px){:root{--gut:24px;--gap:18px}}

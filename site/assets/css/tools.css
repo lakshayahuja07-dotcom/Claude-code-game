@@ -1,0 +1,19 @@
+/* Free tools directory + tool page shell + Play arcade */
+.tool-card{position:relative}
+.tool-card h2,.tool-card h3{margin:0}
+.tool-card .stretch::after{content:"";position:absolute;inset:0;border-radius:var(--r)}
+.tool-card .btn{position:relative;z-index:1}
+.tool-head{padding:26px 0 10px}
+.tool-head h1{font-size:clamp(1.9rem,5vw,2.8rem)}
+
+/* Play */
+.arcade{padding:14px;border-radius:24px;background:linear-gradient(160deg,rgba(19,148,216,.18),rgba(21,24,28,.6) 40%,rgba(51,192,120,.14)),var(--rec);border:1px solid var(--glass-b);box-shadow:var(--glass-hi),0 30px 80px rgba(0,0,0,.45)}
+.arcade-screen{border-radius:14px;overflow:hidden;background:var(--base);border:1px solid rgba(255,255,255,.08)}
+.sai-game-frame{width:100%;aspect-ratio:16/9;border:0;display:block}
+@media (max-width:600px){.sai-game-frame{aspect-ratio:4/5}}
+.arcade-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 4px 2px}
+.arcade-bar p{margin:0;font-size:.92rem}
+.game-status{color:var(--t3);font-size:.86rem;min-height:1.3em}
+.keys{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.keys li{margin:0;color:var(--t2);font-size:.88rem}
+kbd{display:inline-block;min-width:26px;padding:2px 7px;border-radius:6px;background:var(--elev);border:1px solid var(--glass-b);border-bottom-width:2px;color:var(--t1);font:600 .82rem/1.4 var(--font);text-align:center}
