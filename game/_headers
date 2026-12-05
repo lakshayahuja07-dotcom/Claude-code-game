@@ -1,0 +1,12 @@
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'self' https://sai.markets https://www.sai.markets https://*.sai.markets https://amdtechlab.com https://www.amdtechlab.com
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+
+# VIVAAH CUSTOM DOMAIN: https://vivaah.sai.markets is already covered by https://*.sai.markets.
+# If Vivaah later moves to its own domain, append it to the END of the frame-ancestors list above,
+# e.g. "... https://www.amdtechlab.com https://vivaahdomain.com https://www.vivaahdomain.com"
+# and also add it to FIXED_ORIGINS in game.js (postMessage allow-list).
+# Never add X-Frame-Options here: it would override frame-ancestors and break embedding.

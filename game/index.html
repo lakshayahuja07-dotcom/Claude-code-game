@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-theme="sai">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SAI Stick Brawl</title>
+<meta name="description" content="SAI Stick Brawl: a one-tap stickman fighting game. Defeat 10 villains, then keep going in Endless Brawl.">
+<meta name="theme-color" content="#1c1f24">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="style.css">
+<script src="game.js" defer></script>
+</head>
+<body>
+<main id="stage">
+  <canvas id="cv" tabindex="0" aria-label="SAI Stick Brawl arena. Tap, click or press Space to attack."></canvas>
+  <header id="hud" aria-label="Game status">
+    <div class="side p"><div class="lbl">You</div><div class="bar" aria-label="Your health"><i id="pHp"></i></div></div>
+    <div class="mid"><span id="lvl" class="pill">LV 1</span><span id="score" aria-label="Score">0</span><span id="best" class="dim">BEST 0</span></div>
+    <div class="side v"><div class="lbl" id="vName">Villain</div><div class="bar" aria-label="Villain health"><i id="vHp"></i></div></div>
+    <div class="btns">
+      <button id="bPause" type="button" aria-label="Pause (P)"><svg class="i-a" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><svg class="i-b" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg></button>
+      <button id="bMute" type="button" aria-label="Mute (M)"><svg class="i-a" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM15.5 8.5a5 5 0 010 7l-1.4-1.4a3 3 0 000-4.2zM18.4 5.6a9 9 0 010 12.8L17 17a7 7 0 000-9.9z"/></svg><svg class="i-b" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9.4L17.4 8l2.1 2.1L21.6 8 23 9.4l-2.1 2.1 2.1 2.1-1.4 1.4-2.1-2.1-2.1 2.1-1.4-1.4 2.1-2.1z"/></svg></button>
+      <button id="bFs" type="button" aria-label="Fullscreen (F)"><svg viewBox="0 0 24 24"><path d="M4 4h6v2H6v4H4zM14 4h6v6h-2V6h-4zM4 14h2v4h4v2H4zM18 14h2v6h-6v-2h4z"/></svg></button>
+    </div>
+  </header>
+  <div id="ov" class="show" aria-live="polite"><div class="card"><h1 id="ovT">SAI Stick Brawl</h1><p id="ovS">Loading…</p><div id="ovB"></div></div></div>
+  <noscript><p class="nojs">SAI Stick Brawl needs JavaScript enabled.</p></noscript>
+</main>
+</body>
+</html>
